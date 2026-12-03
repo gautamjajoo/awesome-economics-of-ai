@@ -270,6 +270,8 @@ Reported time savings are one input to a return calculation. Implementation, rev
 - [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI](https://www.nber.org/papers/w33777) - Humlum and Vestergaard (2025 working paper, subsequently revised). Links Danish adoption surveys to administrative labor records. Previously titled *Large Language Models, Small Labor Market Effects*. [![Study][study-badge]](#reading-the-labels)
 - [Companies Hire More after AI Adoption](https://ramp.com/data/heavy-ai-adopters-hire-more) - Ara Kharazian, Ramp (June 2026). An accessible summary of a working paper linking AI spending to Revelio Labs workforce data, with a link to the study. Separates adoption intensity and entry-level hiring; adopters differ from other firms before adoption, so the headline is not a general causal conclusion. [![Industry][industry-badge]](#reading-the-labels)
 
+- [Monthly Panel of Listed AI Training Pay](https://www.aitrainingpay.com/research/monthly-panel) - AI Training Pay (2026). Listed hourly pay for AI training work (model evaluation, RLHF, data annotation, expert and language roles) from the public job boards of 16 platforms, frozen on the 1st of each month and broken out by platform, field, credential and language. Listed rates, not earnings; "up to" ceilings are kept out of medians, and editions are restated rather than overwritten when the method changes. CSV and codebook under CC BY 4.0 ([DOI](https://doi.org/10.5281/zenodo.24525171)). [![Data][data-badge]](#reading-the-labels) [![Living][living-badge]](#reading-the-labels)
+
 ### Skills and new tasks
 
 *How do new tasks offset displacement, and which skills become more valuable?*
