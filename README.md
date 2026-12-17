@@ -191,6 +191,7 @@ When comparing resources, distinguish open weights from rights to use, modify, a
 
 *Who supplies training data, who gets paid, and how do rights affect entry?*
 
+- [AI Training Labor Market Data](https://doi.org/10.5281/zenodo.23042213) - Pietro Romeo, aitrainer.work (2026, monthly versions). Hourly pay, listing volume, listing lifespan and contract length for paid AI training work, in which contractors write, rate and correct model output for AI developers. The 2026-11 version is built from 10,753 job listings on 31 hiring platforms. Pay is the rate each listing states, not realized earnings. CSV and JSON, CC BY 4.0. [![Data][data-badge]](#reading-the-labels) [![Living][living-badge]](#reading-the-labels)
 
 ### AI agents and transaction costs
 
